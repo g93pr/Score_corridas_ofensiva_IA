@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:26:26-03:00",
+  "updatedAt": "2026-12-09T07:30:21-03:00",
   "locations": [
     {
       "id": "pq-ibirapuera",
@@ -12,78 +12,78 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
-          "score": 70,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-08, as condições para correr em Pq. Ibirapuera são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
-        },
-        {
           "date": "2026-12-09",
-          "score": 56,
-          "status": "attention",
-          "summary": "Na data 2026-12-09, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 63,
+          "status": "acceptable",
+          "summary": "Na data 2026-12-09, as condições para correr em Pq. Ibirapuera são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
-          "score": 48,
+          "score": 47,
           "status": "attention",
-          "summary": "Na data 2026-12-10, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-10, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 08:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-11",
-          "score": 38,
-          "status": "unfavorable",
-          "summary": "Na data 2026-12-11, as condições para correr em Pq. Ibirapuera são desfavoráveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 50,
+          "status": "attention",
+          "summary": "Na data 2026-12-11, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-12",
-          "score": 60,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-12, as condições para correr em Pq. Ibirapuera são aceitáveis. A melhor janela está por volta de 06:00, considerando os horários mais comuns para a prática."
+          "score": 58,
+          "status": "attention",
+          "summary": "Na data 2026-12-12, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 55,
+          "status": "attention",
+          "summary": "Na data 2026-12-13, as condições para correr em Pq. Ibirapuera são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
-          "status": "acceptable",
-          "score": 70,
-          "bestTime": "05:00:00"
-        },
-        {
           "date": "2026-12-09",
-          "status": "attention",
-          "score": 56,
+          "status": "acceptable",
+          "score": 63,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-10",
           "status": "attention",
-          "score": 48,
-          "bestTime": "05:00:00"
+          "score": 47,
+          "bestTime": "08:00:00"
         },
         {
           "date": "2026-12-11",
-          "status": "unfavorable",
-          "score": 38,
+          "status": "attention",
+          "score": 50,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-12",
-          "status": "acceptable",
-          "score": 60,
-          "bestTime": "06:00:00"
+          "status": "attention",
+          "score": 58,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-13",
           "status": "attention",
-          "score": 47,
-          "bestTime": "06:00:00"
+          "score": 55,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-14",
           "status": "attention",
-          "score": 48,
+          "score": 46,
+          "bestTime": "06:00:00"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "attention",
+          "score": 49,
           "bestTime": "06:00:00"
         }
       ]
@@ -99,78 +99,78 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
-          "score": 70,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-08, as condições para correr em Pq. Vila Lobos são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
-        },
-        {
           "date": "2026-12-09",
-          "score": 52,
+          "score": 58,
           "status": "attention",
           "summary": "Na data 2026-12-09, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
-          "score": 49,
+          "score": 44,
           "status": "attention",
-          "summary": "Na data 2026-12-10, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 08:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-10, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-11",
-          "score": 40,
+          "score": 51,
           "status": "attention",
-          "summary": "Na data 2026-12-11, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-11, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-12",
-          "score": 57,
+          "score": 59,
           "status": "attention",
-          "summary": "Na data 2026-12-12, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 06:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-12, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 55,
+          "status": "attention",
+          "summary": "Na data 2026-12-13, as condições para correr em Pq. Vila Lobos são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
-          "status": "acceptable",
-          "score": 70,
-          "bestTime": "05:00:00"
-        },
-        {
           "date": "2026-12-09",
           "status": "attention",
-          "score": 52,
+          "score": 58,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-10",
           "status": "attention",
-          "score": 49,
-          "bestTime": "08:00:00"
+          "score": 44,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-11",
           "status": "attention",
-          "score": 40,
-          "bestTime": "07:00:00"
+          "score": 51,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-12",
           "status": "attention",
-          "score": 57,
-          "bestTime": "06:00:00"
+          "score": 59,
+          "bestTime": "07:00:00"
         },
         {
           "date": "2026-12-13",
+          "status": "attention",
+          "score": 55,
+          "bestTime": "05:00:00"
+        },
+        {
+          "date": "2026-12-14",
           "status": "attention",
           "score": 46,
           "bestTime": "06:00:00"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "status": "attention",
-          "score": 43,
+          "score": 49,
           "bestTime": "06:00:00"
         }
       ]
@@ -186,78 +186,78 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
-          "score": 70,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-08, as condições para correr em Av. Paulista são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
-        },
-        {
           "date": "2026-12-09",
-          "score": 56,
-          "status": "attention",
-          "summary": "Na data 2026-12-09, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 63,
+          "status": "acceptable",
+          "summary": "Na data 2026-12-09, as condições para correr em Av. Paulista são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
-          "score": 48,
+          "score": 47,
           "status": "attention",
-          "summary": "Na data 2026-12-10, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-10, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 08:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-11",
-          "score": 38,
-          "status": "unfavorable",
-          "summary": "Na data 2026-12-11, as condições para correr em Av. Paulista são desfavoráveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 50,
+          "status": "attention",
+          "summary": "Na data 2026-12-11, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-12",
-          "score": 60,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-12, as condições para correr em Av. Paulista são aceitáveis. A melhor janela está por volta de 06:00, considerando os horários mais comuns para a prática."
+          "score": 58,
+          "status": "attention",
+          "summary": "Na data 2026-12-12, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 55,
+          "status": "attention",
+          "summary": "Na data 2026-12-13, as condições para correr em Av. Paulista são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
-          "status": "acceptable",
-          "score": 70,
-          "bestTime": "05:00:00"
-        },
-        {
           "date": "2026-12-09",
-          "status": "attention",
-          "score": 56,
+          "status": "acceptable",
+          "score": 63,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-10",
           "status": "attention",
-          "score": 48,
-          "bestTime": "05:00:00"
+          "score": 47,
+          "bestTime": "08:00:00"
         },
         {
           "date": "2026-12-11",
-          "status": "unfavorable",
-          "score": 38,
+          "status": "attention",
+          "score": 50,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-12",
-          "status": "acceptable",
-          "score": 60,
-          "bestTime": "06:00:00"
+          "status": "attention",
+          "score": 58,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-13",
           "status": "attention",
-          "score": 47,
-          "bestTime": "06:00:00"
+          "score": 55,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-14",
           "status": "attention",
-          "score": 48,
+          "score": 46,
+          "bestTime": "06:00:00"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "attention",
+          "score": 49,
           "bestTime": "06:00:00"
         }
       ]
@@ -273,78 +273,78 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
-          "score": 68,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-08, as condições para correr em Belo Horizonte são aceitáveis. A melhor janela está por volta de 08:00, considerando os horários mais comuns para a prática."
-        },
-        {
           "date": "2026-12-09",
-          "score": 54,
-          "status": "attention",
-          "summary": "Na data 2026-12-09, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 67,
+          "status": "acceptable",
+          "summary": "Na data 2026-12-09, as condições para correr em Belo Horizonte são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
-          "score": 62,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-10, as condições para correr em Belo Horizonte são aceitáveis. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "score": 57,
+          "status": "attention",
+          "summary": "Na data 2026-12-10, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-11",
-          "score": 53,
+          "score": 56,
           "status": "attention",
-          "summary": "Na data 2026-12-11, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-11, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 06:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-12",
-          "score": 50,
+          "score": 56,
           "status": "attention",
           "summary": "Na data 2026-12-12, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 47,
+          "status": "attention",
+          "summary": "Na data 2026-12-13, as condições para correr em Belo Horizonte são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
-          "status": "acceptable",
-          "score": 68,
-          "bestTime": "08:00:00"
-        },
-        {
           "date": "2026-12-09",
-          "status": "attention",
-          "score": 54,
+          "status": "acceptable",
+          "score": 67,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-10",
-          "status": "acceptable",
-          "score": 62,
+          "status": "attention",
+          "score": 57,
           "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-11",
           "status": "attention",
-          "score": 53,
-          "bestTime": "05:00:00"
+          "score": 56,
+          "bestTime": "06:00:00"
         },
         {
           "date": "2026-12-12",
           "status": "attention",
-          "score": 50,
+          "score": 56,
           "bestTime": "07:00:00"
         },
         {
           "date": "2026-12-13",
           "status": "attention",
-          "score": 52,
-          "bestTime": "06:00:00"
+          "score": 47,
+          "bestTime": "07:00:00"
         },
         {
           "date": "2026-12-14",
           "status": "attention",
-          "score": 46,
+          "score": 55,
+          "bestTime": "06:00:00"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "attention",
+          "score": 47,
           "bestTime": "06:00:00"
         }
       ]
@@ -360,20 +360,14 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
-          "score": 55,
-          "status": "attention",
-          "summary": "Na data 2026-12-08, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
-        },
-        {
           "date": "2026-12-09",
-          "score": 47,
+          "score": 48,
           "status": "attention",
-          "summary": "Na data 2026-12-09, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 20:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-09, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 19:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
-          "score": 50,
+          "score": 53,
           "status": "attention",
           "summary": "Na data 2026-12-10, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
@@ -385,29 +379,29 @@
         },
         {
           "date": "2026-12-12",
-          "score": 41,
+          "score": 44,
           "status": "attention",
           "summary": "Na data 2026-12-12, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 46,
+          "status": "attention",
+          "summary": "Na data 2026-12-13, as condições para correr em Cuiabá são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
-          "status": "attention",
-          "score": 55,
-          "bestTime": "07:00:00"
-        },
-        {
           "date": "2026-12-09",
           "status": "attention",
-          "score": 47,
-          "bestTime": "20:00:00"
+          "score": 48,
+          "bestTime": "19:00:00"
         },
         {
           "date": "2026-12-10",
           "status": "attention",
-          "score": 50,
+          "score": 53,
           "bestTime": "05:00:00"
         },
         {
@@ -419,19 +413,25 @@
         {
           "date": "2026-12-12",
           "status": "attention",
-          "score": 41,
+          "score": 44,
           "bestTime": "07:00:00"
         },
         {
           "date": "2026-12-13",
           "status": "attention",
-          "score": 45,
-          "bestTime": "06:00:00"
+          "score": 46,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-14",
           "status": "attention",
-          "score": 48,
+          "score": 52,
+          "bestTime": "06:00:00"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "attention",
+          "score": 45,
           "bestTime": "06:00:00"
         }
       ]
@@ -447,16 +447,10 @@
       "country": "BR",
       "dailyReports": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "score": 59,
           "status": "attention",
-          "summary": "Na data 2026-12-08, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
-        },
-        {
-          "date": "2026-12-09",
-          "score": 61,
-          "status": "acceptable",
-          "summary": "Na data 2026-12-09, as condições para correr em Olinda são aceitáveis. A melhor janela está por volta de 06:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-09, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-10",
@@ -466,30 +460,30 @@
         },
         {
           "date": "2026-12-11",
-          "score": 59,
+          "score": 58,
           "status": "attention",
-          "summary": "Na data 2026-12-11, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 20:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-11, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 05:00, considerando os horários mais comuns para a prática."
         },
         {
           "date": "2026-12-12",
-          "score": 58,
+          "score": 59,
           "status": "attention",
-          "summary": "Na data 2026-12-12, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 20:00, considerando os horários mais comuns para a prática."
+          "summary": "Na data 2026-12-12, as condições para correr em Olinda são de atenção. A melhor janela está por volta de 07:00, considerando os horários mais comuns para a prática."
+        },
+        {
+          "date": "2026-12-13",
+          "score": 60,
+          "status": "acceptable",
+          "summary": "Na data 2026-12-13, as condições para correr em Olinda são aceitáveis. A melhor janela está por volta de 20:00, considerando os horários mais comuns para a prática."
         }
       ],
       "timeZone": "America/Sao_Paulo",
       "upcomingDays": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "status": "attention",
           "score": 59,
           "bestTime": "05:00:00"
-        },
-        {
-          "date": "2026-12-09",
-          "status": "acceptable",
-          "score": 61,
-          "bestTime": "06:00:00"
         },
         {
           "date": "2026-12-10",
@@ -500,25 +494,31 @@
         {
           "date": "2026-12-11",
           "status": "attention",
-          "score": 59,
-          "bestTime": "20:00:00"
+          "score": 58,
+          "bestTime": "05:00:00"
         },
         {
           "date": "2026-12-12",
           "status": "attention",
-          "score": 58,
-          "bestTime": "20:00:00"
+          "score": 59,
+          "bestTime": "07:00:00"
         },
         {
           "date": "2026-12-13",
+          "status": "acceptable",
+          "score": 60,
+          "bestTime": "20:00:00"
+        },
+        {
+          "date": "2026-12-14",
           "status": "acceptable",
           "score": 61,
           "bestTime": "06:00:00"
         },
         {
-          "date": "2026-12-14",
-          "status": "attention",
-          "score": 58,
+          "date": "2026-12-15",
+          "status": "acceptable",
+          "score": 60,
           "bestTime": "06:00:00"
         }
       ]
